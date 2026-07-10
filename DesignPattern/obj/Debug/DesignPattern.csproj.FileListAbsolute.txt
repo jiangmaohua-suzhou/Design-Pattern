@@ -1,0 +1,6 @@
+c:\Users\Chris_jiang\source\repos\DesignPattern\DesignPattern\obj\Debug\DesignPattern.csproj.AssemblyReference.cache
+c:\Users\Chris_jiang\source\repos\DesignPattern\DesignPattern\obj\Debug\DesignPattern.csproj.CoreCompileInputs.cache
+c:\Users\Chris_jiang\source\repos\DesignPattern\DesignPattern\bin\Debug\DesignPattern.exe
+c:\Users\Chris_jiang\source\repos\DesignPattern\DesignPattern\bin\Debug\DesignPattern.pdb
+c:\Users\Chris_jiang\source\repos\DesignPattern\DesignPattern\obj\Debug\DesignPattern.exe
+c:\Users\Chris_jiang\source\repos\DesignPattern\DesignPattern\obj\Debug\DesignPattern.pdb
